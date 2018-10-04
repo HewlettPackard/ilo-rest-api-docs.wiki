@@ -12,4 +12,4 @@ Other links:
     * [Managing iLO 5 Sessions with Redfish](https://developer.hpe.com/blog/managing-ilo-sessions-with-redfish)
     * [Setting BIOS and Storage Controller Properties with Redfish](https://developer.hpe.com/blog/setting-bios-and-storage-controller-properties-with-redfish)
     * [Master the Redfish Server States to improve your monitoring and management applications](https://developer.hpe.com/blog/master-the-redfish-server-states-to-improve-your-monitoring-and-manageme)
-
+  * [Redfish DMTF Standard](https://redfish.dmtf.org/)
