@@ -4,5 +4,5 @@ With modern scripting languages, you can easily write simple REST clients for RE
 
 Other links:
   * [HPE iLO 5 REST API Reference Documentation](https://hewlettpackard.github.io/ilo-rest-api-docs/ilo5/)
-  * [HPE iLO 5 REST API Blog](https:/developer.hpe.com/blog#)
+  * [HPE iLO 5 REST API Blog](https://developer.hpe.com/blog#)
   * [HPE Developer Portal](https://developer.hpe.com/)
